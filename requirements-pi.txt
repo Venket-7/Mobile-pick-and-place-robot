@@ -1,0 +1,6 @@
+# Picamera2, OpenCV, NumPy and RPi.GPIO are installed with apt on Raspberry Pi OS.
+pyserial>=3.5
+
+# Optional QR / MySQL inventory experiment:
+pyzbar>=0.1.9
+mysql-connector-python>=8.0

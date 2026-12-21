@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raspberry Pi / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local data and credentials
+*.db
+*.sqlite3
+*.log
+*.csv
+
+# Model weights / generated media
+*.pt
+*.onnx
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
